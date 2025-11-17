@@ -1,1 +1,2 @@
 # emojie_annihilation
+🥳 It's LIVE! My latest creation, Emoji Annihilation, is ready to play! I'm putting my best effort into learning and building, and I'm super excited to share my progress. Go check it out and have fun! 👇💡 Since I'm still learning, I welcome any feedback, corrections, or suggestions for improvement! If you'd like to contribute, let me know!Link: $[https://patricksafari840.github.io/emojie](https://patricksafari840.github.io/emojie)\_annihilation/$
